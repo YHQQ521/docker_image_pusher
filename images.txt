@@ -1,2 +1,2 @@
 --platform=linux/arm64 zlmediakit/zlmediakit:master_py
-ghcr.io/cosyvoice/cosyvoice-300m-lite:latest
+registry.cn-hangzhou.aliyuncs.com/cosyvoice2/cosyvoice2-0.5b:latest
