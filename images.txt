@@ -1,2 +1,4 @@
 --platform=linux/arm64 zlmediakit/zlmediakit:master_py
-registry.cn-hangzhou.aliyuncs.com/cosyvoice2/cosyvoice2-0.5b:latest
+guiji2025/fun-asr:latest
+guiji2025/fish-speech-ziming:latest
+guiji2025/heygem.ai:latest
