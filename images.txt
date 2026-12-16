@@ -1,1 +1,2 @@
 --platform=linux/arm64 zlmediakit/zlmediakit:master_py
+csdnstar/cosyvoice2-0.5b:latest
